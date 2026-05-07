@@ -1,0 +1,13 @@
+openai
+langchain
+langgraph
+python-dotenv
+requests
+transformers
+tiktoken
+pydantic
+langchain-groq
+langchain_community
+torch
+duckduckgo-search
+ddgs
